@@ -1,0 +1,78 @@
+{
+ "slug": "bhavishya-properties-alwar-rajasthan-best-property-dealer-in-alwar-property-dealar-near-me-real-estate-company-in-alwar",
+ "client_display_name": "Bhavishya properties alwar & Rajasthan",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "cast": "west",
+ "style": "festive_lights",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 73575 00911",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Bhavishya properties alwar & Rajasthan"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Own It",
+   "line2": "Early."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Salary Message",
+   "line": "First pay, first dream",
+   "portal": "laptop screen (salary message)"
+  },
+  {
+   "n": 2,
+   "title": "The Shared Room",
+   "line": "Roommates and cheerful chaos",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "Imagining Furniture",
+   "line": "The mirror in the show flat",
+   "portal": "mirror in the show flat"
+  },
+  {
+   "n": 4,
+   "title": "The Video Call",
+   "line": "Proud parents on screen",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 5,
+   "title": "Own-Door Selfie",
+   "line": "Keys in hand",
+   "portal": "front door"
+  },
+  {
+   "n": 6,
+   "title": "Housewarming",
+   "line": "With Bhavishya properties alwar & Rajasthan",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 552,
+ "images_generated": 5,
+ "images_used": 4,
+ "images_wasted": 1,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group scene, nameboard composited per client); s1-s2 per-client generations with the per-client character sheet as reference; PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "nameboard": "blank: nameboard refused for 'Bhavishya properties alwar & Rajasthan' (rect 457,22,238,119 too small)",
+ "group": "S11-west-festive_lights-g1"
+}

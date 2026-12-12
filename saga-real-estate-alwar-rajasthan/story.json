@@ -1,0 +1,78 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "west",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Saga Real Estate-Alwar"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Coming",
+   "line2": "Home."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Rooted",
+   "line2": "Again."
+  }
+ ],
+ "client_display_name": "Saga Real Estate-Alwar",
+ "group_id": "S06-west-soft_morning_pastel-g1",
+ "headline_variant": "H1",
+ "hero_weight_kb": 591,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Shared-scenes mode: s3-s6 from shared group S06-west-soft_morning_pastel-g1 (mechanical PIL backwards composite, pixel-diff 0); s1-s2 unique per client from per-client character sheet; nameboard composited with rollout/nameboard.py where a blank board was found.",
+ "nameboard": "composited 19px dark (['Saga Real', 'Estate-Alwar(Rajasthan)']) on grounded bbox, 5% inset rect 109,145,261,212",
+ "phone": "+91 80580 13642",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A property video on the phone",
+   "n": 1,
+   "portal": "tablet screen (phone substituted per task)",
+   "title": "Far From Home"
+  },
+  {
+   "line": "Sunrise over the city",
+   "n": 2,
+   "portal": "airplane window",
+   "title": "Descending Home"
+  },
+  {
+   "line": "The drive home",
+   "n": 3,
+   "portal": "car windshield",
+   "title": "Airport Hugs"
+  },
+  {
+   "line": "With the representative",
+   "n": 4,
+   "portal": "project gate",
+   "title": "Walking the Plot"
+  },
+  {
+   "line": "Paperwork, family approving",
+   "n": 5,
+   "portal": "laptop screen",
+   "title": "Handshake Day"
+  },
+  {
+   "line": "With Saga Real Estate-Alwar",
+   "n": 6,
+   "portal": null,
+   "title": "Rooted Again"
+  }
+ ],
+ "slug": "saga-real-estate-alwar-rajasthan",
+ "story": "S06",
+ "story_name": "The NRI Returns",
+ "style": "soft_morning_pastel"
+}
